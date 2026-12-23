@@ -10,12 +10,6 @@
 .g-x1{--c:#1463a5;--d:#86c5ff}
 .g-x2{--c:#6b3fa3;--d:#c9a8ff}
 .grp{--ink:var(--c)}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--bg:#121712;--surface:#1c231c;--fg:#eef3ea;--muted:#a6b3a2;--line:#313b30;--accent:#62c585;--accent-fg:#0b1a10;--gold:#ffd66b;--gold-bg:#3d3110;--danger:#ff8a80;color-scheme:dark}
-  :root:not([data-theme="light"]) .grp{--ink:var(--d)}
-}
-:root[data-theme="dark"]{--bg:#121712;--surface:#1c231c;--fg:#eef3ea;--muted:#a6b3a2;--line:#313b30;--accent:#62c585;--accent-fg:#0b1a10;--gold:#ffd66b;--gold-bg:#3d3110;--danger:#ff8a80;color-scheme:dark}
-:root[data-theme="dark"] .grp{--ink:var(--d)}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.45;
   padding-bottom:40px;padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}
@@ -77,6 +71,26 @@ button{cursor:pointer}
 .sheet .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 .msg{margin:10px 0 0;padding:10px 12px;border-radius:8px;background:var(--gold-bg);color:var(--gold);font-weight:600;font-size:.9rem}
 footer{margin-top:28px;color:var(--muted);font-size:.8rem;text-align:center}
+:root{--bg:#fffdf6;--surface:#fff;--fg:#14251a;--muted:#59675b;--line:#d9d2bd}
+.g-bo{--c:#8f3d16}.g-heo{--c:#a62655}.g-ga{--c:#805300}
+.hero{background:transparent;color:var(--fg);border-radius:0;border-bottom:6px double #14713d;text-align:center;padding:16px 4px}
+.hero h1{color:#14713d;text-transform:uppercase;font-size:1.9rem}
+.hero p{color:var(--muted);margin-left:auto;margin-right:auto}
+.hero .deco{display:none}
+.nav button{border-radius:8px;padding:8px 14px}
+.grp{border:0;border-radius:0;background:transparent;margin-top:18px}
+.ghead{background:transparent;color:var(--c);border-bottom:3px solid var(--c);padding:6px 0 10px}
+.ico{width:40px;height:40px;font-size:1.5rem;background:color-mix(in srgb,var(--c) 14%,#fff)}
+.ghead h2{text-transform:uppercase;font-size:1.5rem}
+.count{background:var(--c);color:#fff}
+.gbody{background:transparent;padding:6px 0;gap:8px}
+.subh{background:color-mix(in srgb,var(--c) 13%,#fff);padding:7px 10px;border-radius:6px;font-size:1rem}
+.items{grid-template-columns:1fr;gap:0}
+.item{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;border:0;border-bottom:1px dashed var(--line);border-radius:0;box-shadow:none;background:transparent;padding:11px 6px}
+.name{flex:1;font-size:1.05rem}
+.acts{width:100%}
+.editing .items{grid-template-columns:1fr}
+.item .pic{width:64px;height:64px;aspect-ratio:1;flex:none}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap"></head><body><div id="app"></div>
 <script type="application/json" id="data">{"shop": {"name": "Cám chăn nuôi", "intro": "Cám cho bò, heo, gà. Chọn loại vật nuôi để xem sản phẩm.", "phone": ""}, "items": [{"id": "i0005", "name": "Bò", "note": "", "price": "", "children": [{"id": "i0001", "name": "CARGILL 622", "note": "", "price": "", "children": []}, {"id": "i0002", "name": "NEWHOP 666", "note": "", "price": "", "children": []}, {"id": "i0003", "name": "DACHAN V980F", "note": "", "price": "", "children": []}, {"id": "i0004", "name": "Bò siêu đậm đặc 1kg", "note": "", "price": "", "children": []}]}, {"id": "i0023", "name": "Heo", "note": "", "price": "", "children": [{"id": "i0012", "name": "Heo thịt", "note": "", "price": "", "children": [{"id": "i0006", "name": "8002", "note": "8kg-12kg", "price": "", "children": []}, {"id": "i0007", "name": "1032", "note": "15kg-25kg", "price": "", "children": []}, {"id": "i0008", "name": "1102S", "note": "20kg-40kg", "price": "", "children": []}, {"id": "i0009", "name": "1202S", "note": "50kg-100kg", "price": "", "children": []}, {"id": "i0010", "name": "9652", "note": "40kg-70kg", "price": "", "children": []}, {"id": "i0011", "name": "1610", "note": "10kg - xuất chuồng", "price": "", "children": []}]}, {"id": "i0015", "name": "Heo nái", "note": "", "price": "", "children": [{"id": "i0013", "name": "1042", "note": "Heo mang thai", "price": "", "children": []}, {"id": "i0014", "name": "1052", "note": "Heo nuôi con", "price": "", "children": []}]}, {"id": "i0018", "name": "Heo tập ăn đến 8kg", "note": "", "price": "", "children": [{"id": "i0016", "name": "1012", "note": "Bao 5kg", "price": "", "children": []}, {"id": "i0017", "name": "1012", "note": "Bao 25kg", "price": "", "children": []}]}, {"id": "i0021", "name": "Heo con Cargill", "note": "", "price": "", "children": [{"id": "i0019", "name": "CARGILL 1912", "note": "Túi 5kg", "price": "", "children": []}, {"id": "i0020", "name": "CARGILL 1912", "note": "Túi 25kg", "price": "", "children": []}]}, {"id": "i0022", "name": "Cám 4452", "note": "", "price": "", "children": []}]}, {"id": "i0030", "name": "Gà", "note": "", "price": "", "children": [{"id": "i0024", "name": "GÀ 5311", "note": "", "price": "", "children": []}, {"id": "i0025", "name": "GÀ 5312", "note": "", "price": "", "children": []}, {"id": "i0026", "name": "2101S", "note": "1 ngày đến 21 ngày tuổi", "price": "", "children": []}, {"id": "i0027", "name": "2202S", "note": "21 ngày tuổi trở lên", "price": "", "children": []}, {"id": "i0028", "name": "2203S", "note": "Xuất chuồng", "price": "", "children": []}, {"id": "i0029", "name": "GÀ ĐẺ 3401", "note": "", "price": "", "children": []}]}]}</script>
 <script id="app-script">
